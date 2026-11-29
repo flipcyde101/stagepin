@@ -6,6 +6,7 @@ All notable changes to stagepin are recorded here. The format follows [Keep a Ch
 
 ### Changed
 - README adds the problem statement, recorded demo output and install options.
+- Tagline in the CLI help, README and package description now reads "self-hosted click-to-comment review", described as an alternative to Vercel-style preview comments, to avoid implying affiliation.
 
 ### Added
 - This changelog and a launch post draft (`docs/launch-draft.md`).

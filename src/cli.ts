@@ -16,7 +16,7 @@ export interface ParsedCliArgs {
 }
 
 function printHelp(): void {
-  console.log(`stagepin v0.1.0 - Self-hosted Vercel Preview Comments for any site (zero-code reverse proxy)
+  console.log(`stagepin v0.1.0 - Self-hosted click-to-comment review for any site (zero-code reverse proxy)
 
 Usage:
   stagepin --upstream <url> [options]   Proxy any local/staging site with Shadow DOM review pins

@@ -1,6 +1,6 @@
 # stagepin
 
-**Self-hosted Vercel Preview Comments for any website. Zero-code reverse proxy that injects a Shadow DOM visual feedback overlay, captures console and failed-network diagnostics, persists threads in SQLite, and pushes pins straight to GitHub Issues/PRs.**
+**Self-hosted click-to-comment review for any website, an alternative to Vercel-style preview comments. Zero-code reverse proxy that injects a Shadow DOM visual feedback overlay, captures console and failed-network diagnostics, persists threads in SQLite, and pushes pins straight to GitHub Issues/PRs.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node >=24](https://img.shields.io/badge/node-%3E%3D24.0.0-brightgreen.svg)](https://nodejs.org)

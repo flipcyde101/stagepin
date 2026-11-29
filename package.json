@@ -1,7 +1,7 @@
 {
   "name": "stagepin",
   "version": "0.1.0",
-  "description": "Self-hosted Vercel Preview Comments for any website: zero-code reverse proxy with Shadow DOM pins, console/network capture, SQLite persistence, and GitHub Issue/PR push.",
+  "description": "Self-hosted click-to-comment review for any website (an alternative to Vercel-style preview comments): zero-code reverse proxy with Shadow DOM pins, console/network capture, SQLite persistence, and GitHub Issue/PR push.",
   "license": "MIT",
   "type": "module",
   "engines": {

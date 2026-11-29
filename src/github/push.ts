@@ -85,7 +85,7 @@ export async function pushPinToGitHub(
       Authorization: `Bearer ${cleanToken}`,
       Accept: "application/vnd.github+json",
       "Content-Type": "application/json",
-      "User-Agent": "stagepin/0.1.0",
+      "User-Agent": "stagepin/0.1.1",
       "X-GitHub-Api-Version": "2022-11-28",
     },
     body: JSON.stringify(payload),

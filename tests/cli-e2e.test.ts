@@ -24,7 +24,7 @@ describe("stagepin CLI & built dist/cli.js", () => {
   it("runs built dist/cli.js --help cleanly with node:sqlite preserved", () => {
     const cliPath = resolve(process.cwd(), "dist", "cli.js");
     const out = execFileSync(process.execPath, [cliPath, "--help"], { encoding: "utf8" });
-    expect(out).toContain("stagepin v0.1.0");
+    expect(out).toContain("stagepin v0.1.1");
     expect(out).toContain("--upstream");
     expect(out).toContain("--demo");
     expect(out).toContain("--provenance");

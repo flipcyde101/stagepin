@@ -10,6 +10,7 @@ All notable changes to stagepin are recorded here. The format follows [Keep a Ch
 
 ### Added
 - This changelog and a launch post draft (`docs/launch-draft.md`).
+- `stagepin --provenance` prints JSON with the exact CLI artifact path, package name and version, Node version and SHA-256 (merged from `work/factory-installed-provenance-20261128`).
 
 ## [0.1.0] - 2026-11-21
 

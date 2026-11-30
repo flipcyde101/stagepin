@@ -4,6 +4,8 @@ All notable changes to stagepin are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-30
+
 ### Changed
 - README adds the problem statement, recorded demo output and install options.
 - Tagline in the CLI help, README and package description now reads "self-hosted click-to-comment review", described as an alternative to Vercel-style preview comments, to avoid implying affiliation.
@@ -26,5 +28,6 @@ First public release.
 - `stagepin --demo`: a built-in staging page with a seeded pin and a deliberately failing endpoint.
 - No runtime dependencies.
 
-[Unreleased]: https://github.com/flipcyde101/stagepin/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/flipcyde101/stagepin/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/flipcyde101/stagepin/releases/tag/v0.1.1
 [0.1.0]: https://github.com/flipcyde101/stagepin/releases/tag/v0.1.0

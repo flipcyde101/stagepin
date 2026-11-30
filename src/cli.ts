@@ -16,7 +16,7 @@ export interface ParsedCliArgs {
 }
 
 function printHelp(): void {
-  console.log(`stagepin v0.1.0 - Self-hosted click-to-comment review for any site (zero-code reverse proxy)
+  console.log(`stagepin v0.1.1 - Self-hosted click-to-comment review for any site (zero-code reverse proxy)
 
 Usage:
   stagepin --upstream <url> [options]   Proxy any local/staging site with Shadow DOM review pins
@@ -250,7 +250,7 @@ async function main(): Promise<void> {
     });
   }
 
-  console.log(`stagepin v0.1.0 listening on ${running.url}`);
+  console.log(`stagepin v0.1.1 listening on ${running.url}`);
   console.log(`  upstream: ${upstreamUrl}`);
   if (args.password) {
     console.log(`  guest auth: enabled (magic link format: ${running.url}/?stagepin_key=<your-password>)`);
